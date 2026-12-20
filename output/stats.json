@@ -1,55 +1,55 @@
 {
-  "last_updated": "2026-12-19T23:39:35.183Z",
-  "duration_ms": 41292,
+  "last_updated": "2026-12-20T02:48:36.351Z",
+  "duration_ms": 140867,
   "sources_checked": 11,
   "sources_ok": 11,
-  "scraped_total": 650074,
-  "unique_total": 574796,
+  "scraped_total": 652136,
+  "unique_total": 575318,
   "working_total": null,
   "validated": false,
   "by_type": {
-    "http": 248617,
-    "socks5": 174238,
-    "socks4": 151941
+    "http": 248758,
+    "socks5": 174400,
+    "socks4": 152160
   },
   "providers": [
     {
       "name": "github-raw",
       "ok": true,
-      "count": 622355,
-      "durationMs": 7809,
+      "count": 624302,
+      "durationMs": 7766,
       "error": null,
-      "unique": 573781
+      "unique": 574296
     },
     {
       "name": "proxyscrape",
       "ok": true,
-      "count": 1784,
-      "durationMs": 2098,
+      "count": 2007,
+      "durationMs": 2039,
       "error": null,
-      "unique": 15
+      "unique": 23
     },
     {
       "name": "openproxylist",
       "ok": true,
-      "count": 22058,
-      "durationMs": 2243,
+      "count": 22399,
+      "durationMs": 2218,
       "error": null,
-      "unique": 15
+      "unique": 42
     },
     {
       "name": "proxynova",
       "ok": true,
-      "count": 10,
-      "durationMs": 1066,
+      "count": 4,
+      "durationMs": 933,
       "error": null,
-      "unique": 4
+      "unique": 1
     },
     {
       "name": "free-proxy-list",
       "ok": true,
       "count": 0,
-      "durationMs": 1070,
+      "durationMs": 837,
       "error": null,
       "unique": 0
     },
@@ -57,47 +57,47 @@
       "name": "freeproxy-world",
       "ok": true,
       "count": 750,
-      "durationMs": 21336,
+      "durationMs": 21486,
       "error": null,
-      "unique": 238
+      "unique": 253
     },
     {
       "name": "proxylist-org",
       "ok": true,
-      "count": 135,
-      "durationMs": 14295,
+      "count": 130,
+      "durationMs": 16607,
       "error": null,
-      "unique": 23
+      "unique": 24
     },
     {
       "name": "my-proxy",
       "ok": true,
       "count": 70,
-      "durationMs": 209,
+      "durationMs": 172,
       "error": null,
-      "unique": 0
+      "unique": 1
     },
     {
       "name": "spysone",
       "ok": true,
-      "count": 1412,
-      "durationMs": 28343,
+      "count": 974,
+      "durationMs": 140340,
       "error": null,
-      "unique": 356
+      "unique": 346
     },
     {
       "name": "geonode",
       "ok": true,
       "count": 1500,
-      "durationMs": 3200,
+      "durationMs": 3212,
       "error": null,
-      "unique": 364
+      "unique": 332
     },
     {
       "name": "rcloak",
       "ok": true,
       "count": 0,
-      "durationMs": 37505,
+      "durationMs": 33711,
       "error": null,
       "unique": 0
     }
