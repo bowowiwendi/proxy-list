@@ -26,29 +26,29 @@ grab the lists as txt, JSON or CSV.
 
 | Metric | Value |
 | --- | --- |
-| Total proxies | **611800** |
-| HTTP / HTTPS | 267097 |
-| SOCKS4 | 157640 |
-| SOCKS5 | 187063 |
+| Total proxies | **612547** |
+| HTTP / HTTPS | 267644 |
+| SOCKS4 | 157649 |
+| SOCKS5 | 187254 |
 | Sources checked | 11 (11 healthy) |
 | Live-checked | no — the lists are aggregated and deduplicated, but not connection-tested |
-| Last updated | 2026-12-27T12:20:53.519Z |
+| Last updated | 2026-12-27T19:18:44.488Z |
 
 ### Per-source contribution
 
 ```
 source          raw     unique  
 --------------- ------- ------- 
-github-raw        655277  610630
-spysone             1419     699
-geonode             1500     291
-proxyscrape         1277      88
-openproxylist      20818      64
-proxylist-org        133      22
-my-proxy              70       4
-proxynova              7       2
+github-raw        655903  611090
+spysone             1417     696
+geonode             1500     313
+freeproxy-world      750     251
+openproxylist      20746      92
+proxyscrape         1169      85
+proxylist-org        139      17
+proxynova              9       2
+my-proxy              70       1
 free-proxy-list        0       0
-freeproxy-world        0       0
 rcloak                 0       0
 ```
 
